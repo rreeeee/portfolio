@@ -1,1 +1,7 @@
 node_modules
+.next/
+.vercel
+.react-router/
+build/
+*.tsbuildinfo
+.env*.local
